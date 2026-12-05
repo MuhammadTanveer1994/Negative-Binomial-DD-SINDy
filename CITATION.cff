@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "DD-SINDy for Lyme disease in Ontario: code and data"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "[Family name]"
+    given-names: "[Given names]"
+keywords:
+  - Lyme disease
+  - sparse identification
+  - distributed delay
+  - negative binomial
+  - forecasting
+preferred-citation:
+  type: article
+  title: "Distributed-Delay Sparse Identification for Lyme Disease in Ontario: a Retrospective Comparison with a Distributed-Lag Model"
+  authors:
+    - family-names: "[Family name]"
+      given-names: "[Given names]"
+  journal: "[Journal]"
+  year: 2026
