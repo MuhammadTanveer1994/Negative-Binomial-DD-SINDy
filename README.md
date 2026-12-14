@@ -1,7 +1,7 @@
 # Distributed-delay sparse identification (DD-SINDy) for Lyme disease in Ontario
 
 Code and data for the paper *Distributed-Delay Sparse Identification for Lyme Disease in Ontario: a Retrospective
-Comparison with a Distributed-Lag Model* ([Author names], [year]).
+Comparison with a Distributed-Lag Model*.
 
 The code learns a delay model of monthly reported Lyme disease cases in Ontario, Canada, from past incidence,
 daily temperature and infected ticks simulated by a stage-structured tick model. Each driver enters through a
@@ -158,12 +158,6 @@ how the 2009-2015 months were rebuilt from annual totals, and how the two versio
 (`python compare_vintages.py` lists every difference). Please cite the original sources when you use the
 data.
 
-## Citation
-
-If you use this code, please cite the paper (see [`CITATION.cff`](CITATION.cff)):
-
-> [Author names]. Distributed-Delay Sparse Identification for Lyme Disease in Ontario: a Retrospective
-> Comparison with a Distributed-Lag Model. [Journal], [year]. [DOI]
 
 ## Licence
 
